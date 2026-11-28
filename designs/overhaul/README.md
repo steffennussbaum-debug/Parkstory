@@ -132,3 +132,13 @@ python3 designs/overhaul/sims_patch.py Parkstory-overhaul-tb.html Parkstory-over
 Both simulators are open without an "Open the simulation" button. `sim3d-web/sims3d.js` (three.js) renders each one
 in 3D on top of its 2D logic: physically based materials, image-based lighting, soft shadows and filmic tone
 mapping. Cars can be picked in the 3D stacker view; a 3D/2D switch shows the original drawing.
+
+## Semi-automated systems (Parkline, Uniparker)
+
+```bash
+python3 designs/overhaul/semi_patch.py Parkstory-overhaul-sm.html Parkstory-overhaul-se.html designs/overhaul/semi_media   # build from -se.html
+```
+
+A wide card "Also from Parkstory" under the three TilePark product cards opens its own tab: key data, real footage,
+the operating sequence, the six models, model guidance, installation photos and the technical datasheet (PDF).
+All facts come from the datasheet; clear heights and pit depths are left to the datasheet (imperial edition only).
