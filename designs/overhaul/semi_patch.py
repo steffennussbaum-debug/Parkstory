@@ -99,7 +99,7 @@ T = {
  'Two or three, with or without a pit.': ['Zwei oder drei, mit oder ohne Grube.', 'Deux ou trois, avec ou sans fosse.', 'Dos o tres, con o sin foso.'],
  'Who parks': ['Wer parkt', 'Qui gare la voiture', 'Quién aparca'],
  'The driver parks on the platform; the system moves the platforms.': ['Der Fahrer parkt auf der Plattform, das System bewegt die Plattformen.', 'Le conducteur gare sa voiture sur la plateforme ; le système déplace les plateformes.', 'El conductor aparca en la plataforma; el sistema mueve las plataformas.'],
- 'Explore semi-automated systems →': ['Halbautomatische Systeme ansehen →', 'Découvrir les systèmes semi-automatiques →', 'Ver los sistemas semiautomáticos →'],
+ 'Explore semi-automated systems →': ['Halbautomatische Systeme entdecken →', 'Découvrir les systèmes semi-automatiques →', 'Descubrir los sistemas semiautomáticos →'],
  'Parkstory semi-automated systems': ['Halbautomatische Systeme von Parkstory', 'Systèmes semi-automatiques Parkstory', 'Sistemas semiautomáticos de Parkstory'],
  'Two or three levels. Every car at the push of a button.': ['Zwei oder drei Ebenen. Jedes Auto auf Knopfdruck.', 'Deux ou trois niveaux. Chaque voiture sur simple pression d’un bouton.', 'Dos o tres niveles. Cada coche con solo pulsar un botón.'],
  'Parkstory semi-automated systems stack cars on two or three levels and move them like a sliding puzzle: every car is retrieved independently at the push of a button. Modular segments scale from 3 to 29 cars per power unit, with or without a pit. More cars on the same footprint means more value per square foot for developers and for the banks and investors who fund them.':

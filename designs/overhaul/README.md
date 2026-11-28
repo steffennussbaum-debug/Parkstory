@@ -152,3 +152,7 @@ python3 designs/overhaul/prodtabs2_patch.py Parkstory-overhaul-se.html Parkstory
 All product details start closed. A product card or its link opens only that product's details (a second click
 closes them); links into a closed product, such as the menu's simulator shortcuts, open it first. The tabs listen
 on `window` in the capture phase, so they run before the chapter-view link handling.
+
+```bash
+python3 designs/overhaul/links_patch.py Parkstory-overhaul-pt2.html Parkstory-overhaul-lk.html   # same "Explore … →" link on every product card; build from -lk.html
+```
