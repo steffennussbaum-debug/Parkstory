@@ -142,3 +142,13 @@ python3 designs/overhaul/semi_patch.py Parkstory-overhaul-sm.html Parkstory-over
 A wide card "Also from Parkstory" under the three TilePark product cards opens its own tab: key data, real footage,
 the operating sequence, the six models, model guidance, installation photos and the technical datasheet (PDF).
 All facts come from the datasheet; clear heights and pit depths are left to the datasheet (imperial edition only).
+
+## Product details on request
+
+```bash
+python3 designs/overhaul/prodtabs2_patch.py Parkstory-overhaul-se.html Parkstory-overhaul-pt2.html   # build from -pt2.html
+```
+
+All product details start closed. A product card or its link opens only that product's details (a second click
+closes them); links into a closed product, such as the menu's simulator shortcuts, open it first. The tabs listen
+on `window` in the capture phase, so they run before the chapter-view link handling.
