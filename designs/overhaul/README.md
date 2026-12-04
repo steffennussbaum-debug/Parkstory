@@ -156,3 +156,20 @@ on `window` in the capture phase, so they run before the chapter-view link handl
 ```bash
 python3 designs/overhaul/links_patch.py Parkstory-overhaul-pt2.html Parkstory-overhaul-lk.html   # same "Explore … →" link on every product card; build from -lk.html
 ```
+
+## Post-build patches (from "Plan your garage" on)
+
+The single-file master page used by `designs/build.py` lived outside the repository and is no longer available.
+From here on, changes are applied directly to the built pages in `public/overhaul` (all designs at once):
+
+```bash
+python3 designs/overhaul/plan_garage_patch.py public/overhaul     # chapter "Plan your garage" in "Plan your TilePark"
+python3 designs/overhaul/onefile.py public/overhaul Parkstory-all-designs.html
+```
+
+"Plan your garage": customers upload their plans, must describe curb cuts and entry/exit ways (required step with a
+confirmation), choose the same settings as in the simulators (system, spaces, levels, clear height, stackers and
+levels per stack, empty spaces, transfer cabins, EV chargers and charge per car, use of the freed area, sold or
+rented) and what they want to receive. A live summary with the nearest example building sits beside the form.
+Like the feasibility form, it posts to `data-endpoint` when set; until then it prepares an email to
+info@parkstory.com and asks the customer to attach the plans.
