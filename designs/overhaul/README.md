@@ -173,3 +173,14 @@ levels per stack, empty spaces, transfer cabins, EV chargers and charge per car,
 rented) and what they want to receive. A live summary with the nearest example building sits beside the form.
 Like the feasibility form, it posts to `data-endpoint` when set; until then it prepares an email to
 info@parkstory.com and asks the customer to attach the plans.
+
+## Overhaul Cleaned
+
+```bash
+python3 designs/overhaul/clean_patch.py public/overhaul public/overhaul-cleaned
+```
+
+The overhaul without redundant chapters (35 → 29 chapters): A decision for decades, Cost and scale, Included with every
+TilePark, Tower experience, Follow installations, Engineering ownership with Three traditions, and the second upload
+form (Request your study) are removed; Plan your garage follows the feasibility examples. Links to removed chapters
+lead to the chapter that now covers them. The pages use the media of ../overhaul and are marked noindex.
